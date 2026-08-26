@@ -1,0 +1,76 @@
+/* Global Styles and Design System */
+:root {
+  --font-display: 'Iowan Old Style', 'Palatino Linotype', Georgia, serif;
+  --font-body: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+
+  --color-forest: #173C2E;
+  --color-forest-deep: #0E2A20;
+  --color-green: #2F7A52;
+  --color-green-light: #E9F3EC;
+  --color-gold: #B9832F;
+  --color-gold-light: #F8EFDD;
+  --color-red: #B3271E;
+  --color-red-light: #FBEAE8;
+  --color-blue: #2B5FA3;
+  --color-blue-light: #E9F0FA;
+  --color-bg: #F6F5F0;
+  --color-card: #FFFFFF;
+  --color-border: #E6E2D8;
+  --color-ink: #20241F;
+  --color-ink-soft: #5B6259;
+  --color-ink-faint: #8A8F84;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+  background-color: var(--color-bg);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D8D4C8;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #B5B0A2;
+}
+
+/* Inputs & Focus Ring */
+input:focus, select:focus, textarea:focus, button:focus-visible {
+  outline: 2px solid var(--color-green);
+  outline-offset: 1px;
+}
+
+button {
+  border: none;
+  background: none;
+  font: inherit;
+}
